@@ -15,7 +15,7 @@ from agents.llm_client import InteractionLlmClient
 
 st.set_page_config(page_title="Revenue Growth Intelligence Platform", page_icon="RG", layout="wide")
 
-LOGO_PATH = Path("logo/AnalyticsAI Logo_B7.jpg")
+LOGO_PATH = Path("logo/aai.png")
 
 
 st.markdown(
@@ -683,7 +683,7 @@ def show_tab_header(title: str, description: str) -> None:
         st.subheader(title)
         st.markdown(f"<div class='agent-copy'>{description}</div>", unsafe_allow_html=True)
     with logo_col:
-        show_logo(width=95)
+        show_logo(width=220)
 
 
 config = load_config()
@@ -699,7 +699,7 @@ with hero_col:
         unsafe_allow_html=True,
     )
 with logo_col:
-    show_logo(width=120)
+    show_logo(width=280)
 
 with st.sidebar:
     st.header("Data Sources")
