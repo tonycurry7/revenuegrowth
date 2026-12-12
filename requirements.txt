@@ -1,6 +1,9 @@
-pandas
-openai
-python-dotenv
-pyyaml
-requests
-streamlit
+# Pinned to versions tested on Python 3.13 (local) and 3.14 (Streamlit Cloud) so deploys match tested runs.
+streamlit==1.64.0
+pandas==3.0.6
+numpy==2.5.3
+altair==6.3.0
+pyyaml==6.0.3
+requests==2.32.3
+openai==2.32.0
+python-dotenv==1.1.0
